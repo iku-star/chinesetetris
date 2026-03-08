@@ -1,0 +1,23 @@
+{
+  "name": "華語方塊 Cloud Voice",
+  "short_name": "華語方塊",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0f1220",
+  "description": "商業成品風格的華語俄羅斯方塊，支援 TBCL/HSK、錯題本、拼音、背景音樂，以及雲端 TTS / voice cloning API 介接。",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
